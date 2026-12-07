@@ -1,0 +1,794 @@
+/* Ruth Saintilus
+Cop 3835
+12/4/2026
+Final project style sheet  - this wesite is based helping users learn how to sew  */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Fredoka", Arial, sans-serif;
+    color: #2a1f5c;
+    background-color: #fffaf0;
+    width: 90%;
+    max-width: 1000px;
+    margin: 1em auto;
+    padding: 1em;
+    border: 3px solid #2a1f5c;
+    border-radius: 20px;
+}
+
+/* ----------Header and navigation---------- */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #fff1c9;
+    border: 2px solid #2a1f5c;
+    border-radius: 12px;
+    padding: .75em 1em;
+    margin-bottom: 1em;
+}
+
+nav a, .btn {
+    display: inline-block;
+    padding: .4em 1em;
+    margin: .25em;
+    border: 2px solid #2a1f5c;
+    border-radius: 10px;
+    color: #2a1f5c;
+    text-decoration: none;
+    font-weight: 600;
+    background-color: #fdd5b1;
+}
+
+nav a:nth-child(2) { background-color: #ff7fbf; }
+nav a:nth-child(3) { background-color: #d4c6ff; }
+nav a:nth-child(4) { background-color: #5eead4; }
+
+.btn.pink { background-color: #ff7fbf; }
+.btn.mint { background-color: #5eead4; }
+
+nav a.current, nav a:hover, nav a:focus {
+    background-color: white;
+}
+
+/* ------------Main content-------- */
+
+main {
+    display: block;
+}
+
+h2 {
+    margin-bottom: .5em;
+}
+
+p {
+    margin-bottom: 1em;
+}
+
+.hero {
+    background-color: #fce4f1;
+    border: 2px solid #ee4c9a;
+    border-radius: 12px;
+    padding: 1em;
+    margin-bottom: 1.5em;
+    text-align: center;
+}
+
+.outfit {
+    background-color: #fffaf0;
+    border-radius: 12px;
+    padding: 1em;
+}
+
+.outfit-row figure {
+    flex: 1;
+    min-width: 0;
+}
+
+.outfit-row img {
+    display: block;
+    width: 100%;
+    height: 20em;
+    object-fit: cover;
+    object-position: top;
+}
+
+.outfit-row {
+    display: flex;
+    gap: 2em;
+}
+
+figcaption {
+    margin-top: .5em;
+    font-size: 90%;
+    font-weight: 600;
+    text-align: center;
+}
+
+.outfit-row img {
+    border: 3px dashed #ee4c9a;
+    padding: 4px;
+    background-color: white;
+    box-shadow: 4px 4px 0 #2a1f5c;
+}
+
+/* ---------Images (all pages)--------- */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ----------Footer------------- */
+
+footer {
+    background-color: #fdd5b1;
+    border-radius: 12px;
+    padding: .75em;
+    margin-top: 1em;
+    text-align: center;
+}
+
+footer a {
+    color: #2a1f5c;
+    font-weight: 600;
+}
+
+/*   --------------------basic---------- */ 
+.breadcrumb {
+    background-color: #ccfaef;
+    border: 2px solid #2a1f5c;
+    border-radius: 8px;
+    padding: .4em .8em;
+    margin-bottom: 1em;
+    font-weight: 600;
+}
+
+.breadcrumb a {
+    color: #2a1f5c;
+}
+
+.theme-pink {
+    background-color: #fce4f1;
+    border: 2px solid #ee4c9a;
+}
+
+.page-intro {
+    border-radius: 12px;
+    padding: 1em;
+    margin-bottom: 1.5em;
+}
+
+.card-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.card {
+    flex: 1 1 14em;
+    border-radius: 12px;
+    padding: 1em;
+    color: #2a1f5c;
+    text-decoration: none;
+}
+
+.card:hover, .card:focus {
+    background-color: #ee4c9a;
+    color: white;
+}
+
+/* ------ sewing kit basic-----*/
+.theme-pink {
+    background-color: #fce4f1;
+    border: 2px solid #ee4c9a;
+}
+
+.page-intro {
+    border-radius: 12px;
+    padding: 1.25em;
+    margin-bottom: 1.25em;
+}
+
+.page-intro h3 {
+    margin-top: .5em;
+    margin-bottom: .65em;
+    font-size: 1.15em;
+}
+
+.kit-list {
+    list-style: none;
+}
+
+.kit-list li {
+    background-color: white;
+    border: 2px solid #ee4c9a;
+    border-left: 6px solid #ee4c9a;
+    border-radius: 8px;
+    padding: .65em 1em;
+    margin-bottom: .6em;
+    line-height: 1.4;
+}
+
+.kit-list li:last-child {
+    margin-bottom: 0;
+}
+
+.kit-list li strong {
+    color: #ee4c9a;
+}
+
+
+/* ----------Header and navigation---------- */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #fff1c9;
+    border: 2px solid #2a1f5c;
+    border-radius: 12px;
+    padding: .75em 1em;
+    margin-bottom: 1em;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+nav a, .btn {
+    display: inline-block;
+    padding: .4em 1em;
+    margin: .25em;
+    border: 2px solid #2a1f5c;
+    border-radius: 10px;
+    color: #2a1f5c;
+    text-decoration: none;
+    font-weight: 600;
+    background-color: #fdd5b1;
+}
+
+
+nav a.nav-pink, .btn.pink { background-color: #ff7fbf; }
+nav a.nav-lavender { background-color: #d4c6ff; }
+nav a.nav-mint, .btn.mint { background-color: #5eead4; }
+
+nav a.current, nav a:hover, nav a:focus {
+    background-color: white;
+}
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: .25em;
+    min-width: 11em;
+    border: 2px solid #2a1f5c;
+    border-radius: 10px;
+    padding: .35em;
+    box-shadow: 3px 3px 0 #2a1f5c;
+    z-index: 100;
+}
+
+/* Color-matched Dropdown Boxes */
+.pink-menu { background-color: #fce4f1; }
+.lavender-menu { background-color: #ede9fe; }
+.mint-menu { background-color: #ccfaef; }
+
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    margin: .25em 0;
+    padding: .4em .75em;
+    background-color: white;
+    font-size: .92em;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus {
+    background-color: #2a1f5c;
+    color: white;
+}
+
+/* --------Machine guide layout--------- */
+
+.machine-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    align-items: flex-start;
+}
+
+.machine-photo {
+    flex: 1 1 14em;
+    min-width: 0;
+}
+
+.machine-photo img {
+    display: block;
+    width: 100%;
+    border: 3px dashed #ee4c9a;
+    padding: 4px;
+    background-color: white;
+    box-shadow: 4px 4px 0 #2a1f5c;
+}
+
+.machine-details {
+    flex: 2 1 18em;
+    min-width: 0;
+}
+
+/* -------Tables---------- */
+
+.table-wrap {
+    overflow-x: auto;
+    margin-bottom: 1.5em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+caption {
+    font-weight: 600;
+    text-align: left;
+    margin-bottom: .5em;
+}
+
+th, td {
+    border: 2px solid #ee4c9a;
+    padding: .6em .8em;
+    text-align: left;
+}
+
+th {
+    background-color: #ff7fbf;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fce4f1;
+}
+
+.machine-photo {
+    flex: 1 1 20em;
+    min-width: 0;
+}
+
+.machine-details {
+    flex: 1 1 20em;
+    min-width: 0;
+}
+
+/* --------Getting started layout---------- */
+
+.start-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    align-items: flex-start;
+}
+
+.start-text {
+    flex: 1 1 18em;
+    min-width: 0;
+}
+
+.start-text ol {
+    padding-left: 1.5em;
+}
+
+.start-text li {
+    margin-bottom: .6em;
+    line-height: 1.4;
+}
+
+.start-video {
+    flex: 1 1 18em;
+    min-width: 0;
+}
+
+.start-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 3px dashed #ee4c9a;
+    padding: 4px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 4px 4px 0 #2a1f5c;
+}
+
+/* ---------Projects page---------- */
+
+.theme-lavender {
+    background-color: #ede9fe;
+    border: 2px solid #8b7bd8;
+}
+
+
+
+
+
+.badge {
+    display: inline-block;
+    background-color: white;
+    color: #2a1f5c;
+    border: 2px solid #2a1f5c;
+    border-radius: 999px;
+    padding: .1em .8em;
+    font-size: 85%;
+    font-weight: 600;
+}
+
+
+
+
+/* ---------- Project squares ---------- */
+
+.project-grid {
+    max-width: 42em;
+    margin: 0 auto;
+    gap: .75em;
+}
+
+.project-square {
+    flex: 1 1 calc(50% - .75em);
+    min-width: 12em;
+    display: flex;
+    flex-direction: column;
+    background-color: #ede9fe;
+    border: 2px solid #8b7bd8;
+    border-radius: 12px;
+    padding: .7em;
+    font-size: .92em;
+}
+
+.project-square img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: .5em;
+    border: 2px dashed #8b7bd8;
+    padding: 3px;
+    background-color: white;
+}
+
+.project-square h3 {
+    font-size: 1.05em;
+    margin-bottom: .3em;
+}
+
+.project-square p {
+    margin-bottom: .5em;
+}
+
+.project-square .badge {
+    align-self: flex-start;
+}
+
+.open-btn {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: auto;
+    background-color: #6d4fc9;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    padding: .4em .9em;
+    border-radius: 8px;
+}
+
+.open-btn:hover, .open-btn:focus {
+    background-color: #2a1f5c;
+}
+
+.open-btn:hover, .open-btn:focus {
+    background-color: #2a1f5c;
+}
+
+/* --------tote bag project tutorial pages---------- */
+
+.design-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    align-items: stretch;
+}
+
+.design {
+    flex: 1 1 20em;
+    min-width: 0;
+    background-color: #ede9fe;
+    border: 2px solid #8b7bd8;
+    border-radius: 12px;
+    padding: 1em;
+}
+
+.design h3 {
+    margin-bottom: .6em;
+}
+
+.design h4 {
+    margin: 1em 0 .4em;
+}
+
+.design figure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: contain;
+    border: 3px dashed #8b7bd8;
+    padding: 4px;
+    background-color: white;
+}
+
+.design ul, .design ol {
+    padding-left: 1.5em;
+}
+
+.design li {
+    margin-bottom: .4em;
+    line-height: 1.4;
+}
+
+.next-project {
+    margin-top: 1.5em;
+    text-align: center;
+}
+
+/* ----------Denim page color---------- */
+
+.design.denim {
+    background-color: #e3edf9;
+    border-color: #5b84c4;
+}
+
+.design figure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: contain;
+    border: 3px dashed #8b7bd8;
+    padding: 4px;
+    background-color: white;
+}
+/* ---------Lookbook page---------- */
+
+.theme-mint {
+    background-color: #ccfaef;
+    border: 2px solid #2dc9b0;
+}
+
+.lookbook-card:hover, .lookbook-card:focus {
+    background-color: #2dc9b0;
+    color: #2a1f5c;
+}
+
+.lookbook-gallery {
+    margin-top: 1.5em;
+}
+
+.lookbook-gallery h3 {
+    margin-bottom: .5em;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.gallery figure {
+    flex: 1 1 10em;
+    min-width: 0;
+}
+
+.gallery img {
+    display: block;
+    width: 100%;
+    height: 14em;
+    object-fit: cover;
+    border: 3px dashed #2dc9b0;
+    padding: 4px;
+    background-color: white;
+}
+
+/* Thrift flips: before and after */
+
+.flip {
+    border-radius: 12px;
+    padding: 1em;
+    margin-bottom: 1.5em;
+}
+
+.flip h3 {
+    margin-bottom: .6em;
+}
+
+.flip h4 {
+    margin-bottom: .4em;
+}
+
+.flip ul {
+    padding-left: 1.5em;
+}
+
+.flip li {
+    margin-bottom: .4em;
+    line-height: 1.4;
+}
+
+.before-after {
+    display: flex;
+    align-items: center;
+    gap: .75em;
+    margin-bottom: 1em;
+}
+
+.before-after figure {
+    flex: 1;
+    min-width: 0;
+}
+
+.before-after img {
+    display: block;
+    width: 100%;
+    height: 16em;
+    object-fit: cover;
+    border: 3px dashed #2dc9b0;
+    padding: 4px;
+    background-color: white;
+}
+
+.before-after .arrow {
+    font-size: 2em;
+    font-weight: 600;
+}
+
+/* Fabric pairing cards */
+
+.pairing-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+.pairing-card {
+    flex: 1 1 14em;
+    min-width: 0;
+    border-radius: 12px;
+    padding: 1em;
+}
+
+.pairing-card img {
+    display: block;
+    width: 100%;
+    height: 12em;
+    object-fit: cover;
+    margin-bottom: .75em;
+    border: 3px dashed #2dc9b0;
+    padding: 4px;
+    background-color: white;
+}
+
+.pairing-card h3 {
+    margin-bottom: .4em;
+}
+
+/* ----------thumbs up/ down ---------- */
+
+.helpful-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .75em;
+    background-color: #fce4f1;
+    border: 2px solid #ee4c9a;
+    border-radius: 12px;
+    padding: .75em 1em;
+    margin-top: 1.5em;
+    font-weight: 600;
+}
+
+.helpful-bar p {
+    margin-bottom: 0;
+}
+
+.helpful-btn {
+    display: inline-block;
+    padding: .3em 1.2em;
+    border: 2px solid #2a1f5c;
+    border-radius: 10px;
+    font-size: 1.2em;
+    text-decoration: none;
+}
+
+.helpful-btn.up { background-color: #ff7fbf; }
+.helpful-btn.down { background-color: #5eead4; }
+
+.helpful-btn:hover, .helpful-btn:focus {
+    background-color: white;
+}
+
+/* ----------makes boxes smaller on project---------- */
+.design-row {
+    max-width: 52em;
+    margin: 0 auto;
+}
+
+.design {
+    font-size: .95em;
+    padding: .8em;
+}
+
+/* ---------before and after---------- */
+.before-after {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75em;
+    max-width: 34em;
+    margin: 0 auto 1em;
+}
+
+.before-after img {
+    display: block;
+    width: 100%;
+    height: 18em;
+    object-fit: contain;
+    border: 3px dashed #2dc9b0;
+    padding: 4px;
+    background-color: white;
+}
+
+.pairing-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    max-width: 52em;
+    margin: 0 auto;
+}
+
+.pairing-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: .75em;
+    border: 3px dashed #2dc9b0;
+    padding: 4px;
+    background-color: white;
+}
+
+.credit {
+    font-size: 80%;
+    margin-bottom: 0;
+}

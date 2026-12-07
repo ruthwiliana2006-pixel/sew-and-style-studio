@@ -1,0 +1,86 @@
+<!--
+Ruth Saintilus
+COP 3835
+12/6/2026
+Final project getting started page 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started | Sew &amp; Style Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+    <header>
+        <h1>Sew &amp; Style Studio</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+
+            <div class="dropdown">
+                <a href="basics.html" class="nav-pink current">Basics &#9662;</a>
+                <div class="dropdown-menu pink-menu">
+                    <a href="machine-guide.html">Machine Guide</a>
+                    <a href="getting-started.html">Getting Started</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="../projects/projects.html" class="nav-lavender">Projects &#9662;</a>
+                <div class="dropdown-menu lavender-menu">
+                    <a href="../projects/tote-bag.html">Tote Bag</a>
+                    <a href="../projects/denim-jacket.html">Denim Jacket</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <a href="../lookbook/lookbook.html" class="nav-mint">Lookbook &#9662;</a>
+                <div class="dropdown-menu mint-menu">
+                    <a href="../lookbook/thrift-flips.html">Thrift Flips</a>
+                    <a href="../lookbook/fabric-pairing.html">Fabric Pairing</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="helpful-bar">
+    <p>Was this video helpful?</p>
+    <a href="mailto:sewandstyle@gmail.com?subject=Thumbs%20up%3A%20Getting%20Started%20video" class="helpful-btn up" aria-label="Yes, it was helpful">&#128077;</a>
+    <a href="mailto:sewandstyle@gmail.com?subject=Thumbs%20down%3A%20Getting%20Started%20video" class="helpful-btn down" aria-label="No, it was not helpful">&#128078;</a>
+</section>
+
+   <section class="page-intro theme-pink">
+    <h2>Getting Started</h2>
+    <p>Getting started can be pretty terrifying. Here's a step-by-step video on how you can sew your very first stitch!</p>
+</section>
+
+<section class="start-layout">
+    <div class="start-text">
+        <h3>Your First Stitch</h3>
+        <ol>
+            <li>Plug the foot pedal into the machine.</li>
+            <li>Plug the machine into the wall and turn it on.</li>
+            <li>Lift the presser foot, slide your fabric underneath, and lower the foot to hold it in place.</li>
+            <li>Gently press the foot pedal and guide the fabric with your hands, letting the machine pull it through.</li>
+            <li>Stop pressing the pedal, lift the presser foot, pull your fabric out, and snip the threads.</li>
+        </ol>
+    </div>
+
+    <figure class="start-video">
+        <video controls preload="metadata">
+            <source src="../videos/sewing-machine-recording.mp4" type="video/mp4">
+            <p>Your browser does not support video. <a href="../videos/sewing-machine-recording.mp4">Download the recording</a>.</p>
+        </video>
+        <figcaption>Watch the full video, then try your first stitch on a scrap of fabric.</figcaption>
+    </figure>
+</section>
+
+    <footer>
+        <a href="mailto:sewandstyle@gmail.com">Contact Me</a>
+        <p>&copy; 2026 Sew &amp; Style Studio</p>
+    </footer>
+</body>
+</html>
